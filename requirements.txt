@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+langchain-groq
+langchain-community
+fastapi
+uvicorn
+python-dotenv
